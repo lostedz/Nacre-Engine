@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c12">
+  <title>Nacre Engine — Real-time 3D game engine</title>
+  <meta name="description" content="Explore Nacre Engine’s real-time 3D editor, material tools, and gameplay timeline through the marble halls of Pearl.">
+  <meta property="og:title" content="Nacre Engine">
+  <meta property="og:description" content="Inside the real-time 3D game engine behind Pearl.">
+  <meta property="og:image" content="https://lostedz.github.io/Nacre-Engine/media/water.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="media/nacre.png">
+  <link rel="preload" href="media/water.png" as="image">
+  <link rel="stylesheet" href="nacre.css">
+  <script defer src="nacre.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.8-.25.8-.56v-2.16c-3.24.71-3.92-1.37-3.92-1.37-.52-1.35-1.29-1.7-1.29-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.39.97.1-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.74 0-1.27.46-2.31 1.2-3.13-.12-.29-.52-1.47.12-3.08 0 0 .98-.31 3.19 1.2a11.15 11.15 0 0 1 5.81 0c2.21-1.51 3.19-1.2 3.19-1.2.64 1.61.24 2.79.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.46-2.72 5.44-5.32 5.73.42.36.79 1.07.79 2.16v3.19c0 .31.22.68.81.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  </svg>
+  <a class="skip" href="#editor">Skip to editor</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#overview"><img src="media/nacre.png" alt="" width="42" height="42">Nacre Engine</a>
+      <nav id="links" aria-label="Primary">
+        <a href="#overview" aria-current="location">Overview</a><a href="#editor">Editor</a><a href="#gallery">Gallery</a><a href="#pearl">Pearl</a>
+      </nav>
+      <a class="github" href="https://github.com/lostedz/Nacre-Engine" aria-label="Nacre Engine on GitHub"><svg><use href="#github"/></svg><span>GitHub</span><svg class="diagonal"><use href="#right"/></svg></a>
+      <button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="overview" aria-label="Engine overview">
+      <div class="backdrop" aria-hidden="true"><div class="visual"><img src="media/water.png" fetchpriority="high" alt=""></div></div>
+      <div class="wrap hero">
+        <div class="intro">
+          <p class="label">Real-time 3D game engine</p>
+          <h1>Nacre <span>Engine</span></h1>
+          <p class="lead">Shape materials, build worlds, and replay every moment of your game in one editor.</p>
+          <div class="actions">
+            <a class="primary" href="#editor">Explore the editor <svg class="down"><use href="#right"/></svg></a>
+            <a class="secondary" href="#gallery"><svg><use href="#grid"/></svg>View gallery</a>
+          </div>
+        </div>
+        <div class="scene-controls">
+          <div class="scene-info" aria-live="polite"><span id="number">01</span><span class="meter"><i></i></span><span>04</span><span id="scene">Flooded Hall</span></div>
+          <div class="controls">
+            <button id="back" aria-label="Previous scene"><svg class="left"><use href="#right"/></svg></button>
+            <button id="forward" aria-label="Next scene"><svg><use href="#right"/></svg></button>
+            <button id="enlarge" aria-label="View full scene"><svg><use href="#expand"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="editor" class="wrap section">
+      <p class="label">Inside Nacre</p>
+      <div class="heading"><h2>The editor</h2>
+        <div class="switch" aria-label="Editor view" role="group">
+          <button aria-pressed="true">Play mode</button><button aria-pressed="false">Materials</button><button aria-pressed="false">Profiler</button>
+        </div>
+      </div>
+      <p class="description" id="editor-copy" aria-live="polite">Play Pearl in the viewport, then step through a run on the timeline. Mark a moment, change playback speed, or compare two points in time.</p>
+      <button id="editor-shot" class="picture" aria-label="Enlarge editor screenshot"><img src="media/pearl-editor.png" width="1600" height="900" alt="Pearl running in Nacre above a seven-second gameplay timeline."><svg><use href="#expand"/></svg></button>
+    </section>
+    <section id="gallery" class="wrap section">
+      <p class="label">In-engine captures</p>
+      <div class="heading"><h2>Scene gallery</h2><a class="text-link" href="media/nacre-hall.png">Original contact sheet <svg class="diagonal"><use href="#right"/></svg></a></div>
+      <div class="grid"></div>
+    </section>
+    <section id="pearl" class="wrap section">
+      <div class="story">
+        <p class="label">Made with Nacre</p>
+        <h2>Pearl</h2>
+        <p class="description">Roll a pearl across broken marble, over a fallen column, and into a domed temple. Follow the journey to the waiting shell in 16 frames from the game.</p>
+        <div class="controls">
+          <button id="prev-frame" aria-label="Previous gameplay frame"><svg class="left"><use href="#right"/></svg></button>
+          <button id="next-frame" aria-label="Next gameplay frame"><svg><use href="#right"/></svg></button>
+          <span id="frame" aria-live="polite"></span>
+        </div>
+        <a class="text-link" href="media/pearl-sequence.png">Full sequence with ending <svg class="diagonal"><use href="#right"/></svg></a>
+      </div>
+      <button id="game" class="picture" aria-label="Enlarge gameplay frame"></button>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#overview"><img src="media/nacre.png" width="36" height="36" alt="">Nacre Engine</a>
+    <a class="text-link" href="https://github.com/lostedz/Nacre-Engine">GitHub <svg class="diagonal"><use href="#right"/></svg></a>
+    <a class="text-link" href="#overview">Back to top <svg class="up"><use href="#right"/></svg></a>
+  </footer>
+  <dialog aria-label="Image viewer">
+    <div class="viewer">
+      <button id="close" aria-label="Close viewer" autofocus><svg><use href="#cross"/></svg></button>
+      <div id="image"></div>
+      <div class="caption"><div aria-live="polite"><strong id="title"></strong> <span id="count"></span></div>
+        <div class="controls">
+          <a id="original" class="text-link">Original <svg class="diagonal"><use href="#right"/></svg></a>
+          <button id="previous" aria-label="Previous image"><svg class="left"><use href="#right"/></svg></button>
+          <button id="next" aria-label="Next image"><svg><use href="#right"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
