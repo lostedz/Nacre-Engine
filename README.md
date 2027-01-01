@@ -7,6 +7,7 @@
 <p align="center">A 3D game engine with real-time rendering, material editing, and a timeline for reviewing gameplay.</p>
 
 <p align="center">
+  <a href="https://github.com/lostedz/Nacre-Engine/releases/latest"><strong>Download</strong></a> &nbsp;·&nbsp;
   <a href="https://lostedz.github.io/Nacre-Engine/"><strong>Visit the website</strong></a> &nbsp;·&nbsp;
   <a href="#pearl">Pearl</a> &nbsp;·&nbsp;
   <a href="#materials">Materials</a> &nbsp;·&nbsp;
@@ -14,6 +15,12 @@
 </p>
 
 ![A pearl and a gold sphere in a flooded marble hall, with rippling reflections above a submerged block.](media/water.png)
+
+## Download
+
+Get the installer from the [latest release](https://github.com/lostedz/Nacre-Engine/releases/latest). It includes the editor, *Pearl*, and example scenes.
+
+You need Windows 11 and a graphics card with ray tracing and mesh shaders: GeForce RTX, Radeon RX 6000, Intel Arc, or newer. The first start of *Pearl* takes several minutes while its temple is computed.
 
 ## Pearl
 
